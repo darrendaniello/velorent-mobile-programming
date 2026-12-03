@@ -6,7 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC"
+    android:background="@color/background"
     tools:context=".ProfileActivity">
 
     <!-- APP BAR -->
@@ -43,7 +43,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="ACCOUNT HUB"
-                android:textColor="#2563EB"
+                android:textColor="@color/primary_blue"
                 android:textSize="11sp"
                 android:textStyle="bold"
                 android:letterSpacing="0.08"
@@ -57,7 +57,7 @@
                 android:text="My Profile"
                 android:textSize="22sp"
                 android:textStyle="bold"
-                android:textColor="#172554"
+                android:textColor="@color/primary_navy"
                 android:layout_marginStart="16dp"
                 android:layout_marginTop="4dp"/>
 
@@ -111,7 +111,7 @@
                                 android:layout_height="20dp"
                                 android:src="@drawable/ic_person"
                                 android:layout_marginEnd="8dp"
-                                app:tint="#2563EB"
+                                app:tint="@color/primary_blue"
                                 android:contentDescription="Username"/>
 
                             <TextView
@@ -122,7 +122,7 @@
                                 android:text="Your username"
                                 android:textSize="15sp"
                                 android:textStyle="bold"
-                                android:textColor="#172554"
+                                android:textColor="@color/primary_navy"
                                 android:maxLines="1"
                                 android:ellipsize="end"/>
 
@@ -141,7 +141,7 @@
                                 android:layout_height="20dp"
                                 android:src="@drawable/ic_mobile_phone"
                                 android:layout_marginEnd="8dp"
-                                app:tint="#2563EB"
+                                app:tint="@color/primary_blue"
                                 android:contentDescription="Phone Number"/>
 
                             <TextView
@@ -151,7 +151,7 @@
                                 android:layout_weight="1"
                                 android:text="+62 812-XXXX-XXXX"
                                 android:textSize="13sp"
-                                android:textColor="#64748B"
+                                android:textColor="@color/text_secondary"
                                 android:maxLines="1"
                                 android:ellipsize="end"/>
 
@@ -197,10 +197,10 @@
                             android:layout_height="40dp"
                             android:src="@drawable/ic_outline_car"
                             android:background="@drawable/bg_avatar_circle"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="9dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Trips Done"/>
 
                         <TextView
@@ -209,7 +209,7 @@
                             android:text="12"
                             android:textSize="22sp"
                             android:textStyle="bold"
-                            android:textColor="#172554"
+                            android:textColor="@color/primary_navy"
                             android:layout_marginTop="6dp"/>
 
                         <TextView
@@ -218,7 +218,7 @@
                             android:text="Trips Done"
                             android:textSize="11sp"
                             android:textStyle="bold"
-                            android:textColor="#64748B"
+                            android:textColor="@color/text_secondary"
                             android:gravity="center"/>
 
                     </LinearLayout>
@@ -249,10 +249,10 @@
                             android:layout_height="40dp"
                             android:src="@drawable/ic_gift"
                             android:background="@drawable/bg_avatar_circle"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="9dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Active Perks"/>
 
                         <TextView
@@ -261,7 +261,7 @@
                             android:text="4"
                             android:textSize="22sp"
                             android:textStyle="bold"
-                            android:textColor="#172554"
+                            android:textColor="@color/primary_navy"
                             android:layout_marginTop="6dp"/>
 
                         <TextView
@@ -270,7 +270,7 @@
                             android:text="Active Perks"
                             android:textSize="11sp"
                             android:textStyle="bold"
-                            android:textColor="#64748B"
+                            android:textColor="@color/text_secondary"
                             android:gravity="center"/>
 
                     </LinearLayout>
@@ -300,10 +300,10 @@
                             android:layout_height="40dp"
                             android:src="@drawable/ic_star"
                             android:background="@drawable/bg_avatar_circle"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="9dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Driver Score"/>
 
                         <TextView
@@ -312,7 +312,7 @@
                             android:text="4.3"
                             android:textSize="22sp"
                             android:textStyle="bold"
-                            android:textColor="#172554"
+                            android:textColor="@color/primary_navy"
                             android:layout_marginTop="6dp"/>
 
                         <TextView
@@ -321,7 +321,7 @@
                             android:text="Driver Score"
                             android:textSize="11sp"
                             android:textStyle="bold"
-                            android:textColor="#64748B"
+                            android:textColor="@color/text_secondary"
                             android:gravity="center"/>
 
                     </LinearLayout>
@@ -337,7 +337,7 @@
                 android:layout_height="wrap_content"
                 android:text="Account Settings"
                 android:textSize="18sp"
-                android:textColor="#172554"
+                android:textColor="@color/primary_navy"
                 android:textStyle="bold"
                 android:layout_marginStart="16dp"
                 android:layout_marginEnd="16dp"
@@ -378,10 +378,10 @@
                             android:layout_height="44dp"
                             android:src="@drawable/ic_receipt"
                             android:background="@drawable/bg_badge"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="10dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Rental History"/>
 
                         <LinearLayout
@@ -398,7 +398,7 @@
                                 android:text="Rental History"
                                 android:textSize="14sp"
                                 android:textStyle="bold"
-                                android:textColor="#172554"/>
+                                android:textColor="@color/primary_navy"/>
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -406,7 +406,7 @@
                                 android:layout_marginTop="4dp"
                                 android:text="View your past and completed bookings"
                                 android:textSize="12sp"
-                                android:textColor="#64748B"/>
+                                android:textColor="@color/text_secondary"/>
 
                         </LinearLayout>
 
@@ -415,7 +415,7 @@
                             android:layout_height="20dp"
                             android:src="@drawable/ic_arrow"
                             android:scaleType="fitCenter"
-                            app:tint="#94A3B8"
+                            app:tint="@color/text_hint"
                             android:contentDescription="Open Rental History"/>
 
                     </LinearLayout>
@@ -428,7 +428,7 @@
                         android:layout_marginEnd="10dp"
                         android:layout_marginTop="4dp"
                         android:layout_marginBottom="4dp"
-                        android:background="#E2E8F0"/>
+                        android:background="@color/divider"/>
 
                     <!-- STORE LOCATION -->
                     <LinearLayout
@@ -447,10 +447,10 @@
                             android:layout_height="44dp"
                             android:src="@drawable/ic_location"
                             android:background="@drawable/bg_badge"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="10dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Store Locations"/>
 
                         <LinearLayout
@@ -467,7 +467,7 @@
                                 android:text="Store Locations"
                                 android:textSize="14sp"
                                 android:textStyle="bold"
-                                android:textColor="#172554"/>
+                                android:textColor="@color/primary_navy"/>
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -475,7 +475,7 @@
                                 android:layout_marginTop="4dp"
                                 android:text="Find VeloRent branches and pickup locations"
                                 android:textSize="12sp"
-                                android:textColor="#64748B"/>
+                                android:textColor="@color/text_secondary"/>
 
                         </LinearLayout>
 
@@ -484,7 +484,7 @@
                             android:layout_height="20dp"
                             android:src="@drawable/ic_arrow"
                             android:scaleType="fitCenter"
-                            app:tint="#94A3B8"
+                            app:tint="@color/text_hint"
                             android:contentDescription="Open Store Locations"/>
 
                     </LinearLayout>
@@ -528,10 +528,10 @@
                             android:layout_height="44dp"
                             android:src="@drawable/ic_payment"
                             android:background="@drawable/bg_badge"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="10dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Payment Methods"/>
 
                         <LinearLayout
@@ -548,7 +548,7 @@
                                 android:text="Payment Methods"
                                 android:textSize="14sp"
                                 android:textStyle="bold"
-                                android:textColor="#172554"/>
+                                android:textColor="@color/primary_navy"/>
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -556,7 +556,7 @@
                                 android:layout_marginTop="4dp"
                                 android:text="Manage your available payment methods"
                                 android:textSize="12sp"
-                                android:textColor="#64748B"/>
+                                android:textColor="@color/text_secondary"/>
 
                         </LinearLayout>
 
@@ -564,7 +564,7 @@
                             android:layout_width="20dp"
                             android:layout_height="20dp"
                             android:src="@drawable/ic_arrow"
-                            app:tint="#94A3B8"
+                            app:tint="@color/text_hint"
                             android:contentDescription="Open Payment Methods"/>
 
                     </LinearLayout>
@@ -577,7 +577,7 @@
                         android:layout_marginEnd="10dp"
                         android:layout_marginTop="4dp"
                         android:layout_marginBottom="4dp"
-                        android:background="#E2E8F0"/>
+                        android:background="@color/divider"/>
 
                     <!-- DRIVER DOCUMENTS -->
                     <LinearLayout
@@ -596,10 +596,10 @@
                             android:layout_height="44dp"
                             android:src="@drawable/ic_id_card"
                             android:background="@drawable/bg_badge"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="10dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Driver Documents"/>
 
                         <LinearLayout
@@ -616,7 +616,7 @@
                                 android:text="Driver's License &amp; Documents"
                                 android:textSize="14sp"
                                 android:textStyle="bold"
-                                android:textColor="#172554"/>
+                                android:textColor="@color/primary_navy"/>
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -624,7 +624,7 @@
                                 android:layout_marginTop="4dp"
                                 android:text="Manage your KTP and SIM A documents"
                                 android:textSize="12sp"
-                                android:textColor="#64748B"/>
+                                android:textColor="@color/text_secondary"/>
 
                         </LinearLayout>
 
@@ -632,7 +632,7 @@
                             android:layout_width="20dp"
                             android:layout_height="20dp"
                             android:src="@drawable/ic_arrow"
-                            app:tint="#94A3B8"
+                            app:tint="@color/text_hint"
                             android:contentDescription="Open Driver Documents"/>
 
                     </LinearLayout>
@@ -645,7 +645,7 @@
                         android:layout_marginEnd="10dp"
                         android:layout_marginTop="4dp"
                         android:layout_marginBottom="4dp"
-                        android:background="#E2E8F0"/>
+                        android:background="@color/divider"/>
 
                     <!-- HELP AND SUPPORT -->
                     <LinearLayout
@@ -664,10 +664,10 @@
                             android:layout_height="44dp"
                             android:src="@drawable/ic_support_agent"
                             android:background="@drawable/bg_badge"
-                            android:backgroundTint="#EAF1FF"
+                            android:backgroundTint="@color/background_light_blue"
                             android:padding="10dp"
                             android:scaleType="fitCenter"
-                            app:tint="#2563EB"
+                            app:tint="@color/primary_blue"
                             android:contentDescription="Help and Support"/>
 
                         <LinearLayout
@@ -684,7 +684,7 @@
                                 android:text="Help &amp; Support"
                                 android:textSize="14sp"
                                 android:textStyle="bold"
-                                android:textColor="#172554"/>
+                                android:textColor="@color/primary_navy"/>
 
                             <TextView
                                 android:layout_width="match_parent"
@@ -692,7 +692,7 @@
                                 android:layout_marginTop="4dp"
                                 android:text="Get assistance whenever you need help"
                                 android:textSize="12sp"
-                                android:textColor="#64748B"/>
+                                android:textColor="@color/text_secondary"/>
 
                         </LinearLayout>
 
@@ -700,7 +700,7 @@
                             android:layout_width="20dp"
                             android:layout_height="20dp"
                             android:src="@drawable/ic_arrow"
-                            app:tint="#94A3B8"
+                            app:tint="@color/text_hint"
                             android:contentDescription="Open Help and Support"/>
 
                     </LinearLayout>
@@ -722,7 +722,7 @@
                 android:textSize="14sp"
                 android:textStyle="bold"
                 android:textColor="#FFFFFF"
-                app:backgroundTint="#DC2626"
+                app:backgroundTint="@color/danger"
                 app:cornerRadius="10dp"
                 app:icon="@drawable/ic_logout"
                 app:iconGravity="textStart"

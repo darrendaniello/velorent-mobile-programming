@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Basic Colors -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Colors -->
+    <color name="primary_navy">#172554</color>
+    <color name="primary_blue">#2563EB</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F8FAFC</color>
+    <color name="background_light_blue">#EAF1FF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#172554</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Border & Divider -->
+    <color name="border">#CBD5E1</color>
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Status Colors -->
+    <color name="success">#15803D</color>
+    <color name="success_background">#DCFCE7</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="danger_background">#FEF2F2</color>
 </resources>

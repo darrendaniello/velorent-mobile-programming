@@ -6,7 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC"
+    android:background="@color/background"
     tools:context=".RentalHistoryActivity">
 
     <!-- AppBar -->
@@ -35,8 +35,8 @@
         android:imeOptions="actionSearch"
         android:background="@drawable/bg_search_view"
         android:textSize="14sp"
-        android:textColor="#172554"
-        android:textColorHint="#94A3B8"
+        android:textColor="@color/primary_navy"
+        android:textColorHint="@color/text_hint"
         android:fontFamily="sans"
         android:drawableStart="@drawable/ic_search"
         android:drawablePadding="10dp"

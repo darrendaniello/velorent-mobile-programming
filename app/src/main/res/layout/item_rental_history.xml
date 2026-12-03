@@ -21,7 +21,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="4dp"
-            android:background="#2563EB"/>
+            android:background="@color/primary_blue"/>
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -42,7 +42,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:text="TOYOTA"
-                    android:textColor="#64748B"
+                    android:textColor="@color/text_secondary"
                     android:textSize="12sp"
                     android:textStyle="bold"
                     android:letterSpacing="0.05"/>
@@ -55,7 +55,7 @@
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="6dp"
                     android:text="COMPLETED"
-                    android:textColor="#15803D"
+                    android:textColor="@color/success"
                     android:textSize="11sp"
                     android:textStyle="bold"/>
 
@@ -68,7 +68,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
                 android:text="Toyota Avanza"
-                android:textColor="#172554"
+                android:textColor="@color/primary_navy"
                 android:textSize="19sp"
                 android:textStyle="bold"/>
 
@@ -87,7 +87,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
-                android:background="#F8FAFC"
+                android:background="@color/background"
                 android:orientation="horizontal"
                 android:padding="12dp"
                 android:weightSum="2">
@@ -105,7 +105,7 @@
                         android:layout_height="22dp"
                         android:src="@drawable/ic_calender"
                         android:contentDescription="Start date"
-                        app:tint="#2563EB" />
+                        app:tint="@color/primary_blue" />
 
                     <LinearLayout
                         android:layout_width="wrap_content"
@@ -117,7 +117,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Start Date"
-                            android:textColor="#64748B"
+                            android:textColor="@color/text_secondary"
                             android:textSize="11sp"/>
 
                         <TextView
@@ -126,7 +126,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
                             android:text="24 Oct 2026"
-                            android:textColor="#172554"
+                            android:textColor="@color/primary_navy"
                             android:textSize="13sp"
                             android:textStyle="bold"/>
 
@@ -146,7 +146,7 @@
                         android:layout_height="22dp"
                         android:src="@drawable/ic_clock"
                         android:contentDescription="Duration"
-                        app:tint="#2563EB" />
+                        app:tint="@color/primary_blue" />
 
                     <LinearLayout
                         android:layout_width="wrap_content"
@@ -158,7 +158,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Duration"
-                            android:textColor="#64748B"
+                            android:textColor="@color/text_secondary"
                             android:textSize="11sp"/>
 
                         <TextView
@@ -167,7 +167,7 @@
                             android:layout_height="wrap_content"
                             android:layout_marginTop="4dp"
                             android:text="3 Days"
-                            android:textColor="#172554"
+                            android:textColor="@color/primary_navy"
                             android:textSize="13sp"
                             android:textStyle="bold"/>
 

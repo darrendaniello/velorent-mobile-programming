@@ -27,7 +27,7 @@
             android:text="ACTIVE RENTAL"
             android:textSize="11sp"
             android:textStyle="bold"
-            android:textColor="#15803D"
+            android:textColor="@color/success"
             android:background="@drawable/bg_status_active"
             android:paddingHorizontal="10dp"
             android:paddingVertical="6dp" />
@@ -40,7 +40,7 @@
             android:text="TOYOTA AVANZA"
             android:textSize="19sp"
             android:textStyle="bold"
-            android:textColor="#172554"
+            android:textColor="@color/primary_navy"
             android:layout_marginTop="10dp" />
 
         <!-- Vehicle Image -->
@@ -61,7 +61,7 @@
             android:weightSum="3"
             android:layout_marginTop="12dp"
             android:paddingVertical="12dp"
-            android:background="#F8FAFC">
+            android:background="@color/background">
 
             <!-- Start Date -->
             <LinearLayout
@@ -76,7 +76,7 @@
                     android:layout_height="wrap_content"
                     android:text="Start Date"
                     android:textSize="11sp"
-                    android:textColor="#64748B" />
+                    android:textColor="@color/text_secondary" />
 
                 <TextView
                     android:id="@+id/tvStartDate"
@@ -85,7 +85,7 @@
                     android:text="13 Nov 2026"
                     android:textSize="13sp"
                     android:textStyle="bold"
-                    android:textColor="#172554"
+                    android:textColor="@color/primary_navy"
                     android:layout_marginTop="5dp" />
 
             </LinearLayout>
@@ -103,7 +103,7 @@
                     android:layout_height="wrap_content"
                     android:text="Duration"
                     android:textSize="11sp"
-                    android:textColor="#64748B" />
+                    android:textColor="@color/text_secondary" />
 
                 <TextView
                     android:id="@+id/tvDuration"
@@ -112,7 +112,7 @@
                     android:text="3 days"
                     android:textSize="13sp"
                     android:textStyle="bold"
-                    android:textColor="#2563EB"
+                    android:textColor="@color/primary_blue"
                     android:layout_marginTop="5dp" />
 
             </LinearLayout>
@@ -130,7 +130,7 @@
                     android:layout_height="wrap_content"
                     android:text="End Date"
                     android:textSize="11sp"
-                    android:textColor="#64748B" />
+                    android:textColor="@color/text_secondary" />
 
                 <TextView
                     android:id="@+id/tvEndDate"
@@ -139,7 +139,7 @@
                     android:text="16 Nov 2026"
                     android:textSize="13sp"
                     android:textStyle="bold"
-                    android:textColor="#172554"
+                    android:textColor="@color/primary_navy"
                     android:layout_marginTop="5dp" />
 
             </LinearLayout>
@@ -164,7 +164,7 @@
                 android:textSize="12sp"
                 android:textStyle="bold"
                 android:textColor="#FFFFFF"
-                android:backgroundTint="#2563EB"
+                android:backgroundTint="@color/primary_blue"
                 app:cornerRadius="8dp"
                 app:elevation="0dp" />
 
@@ -178,8 +178,8 @@
                 android:text="CANCEL RENTAL"
                 android:textSize="12sp"
                 android:textStyle="bold"
-                android:textColor="#DC2626"
-                android:backgroundTint="#FEF2F2"
+                android:textColor="@color/danger"
+                android:backgroundTint="@color/danger_background"
                 app:cornerRadius="8dp"
                 app:elevation="0dp" />
 

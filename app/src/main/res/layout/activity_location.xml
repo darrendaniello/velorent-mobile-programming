@@ -6,7 +6,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F8FAFC"
+    android:background="@color/background"
     tools:context=".LocationActivity">
 
     <androidx.appcompat.widget.Toolbar
@@ -19,9 +19,9 @@
         android:paddingEnd="16dp"
         app:contentInsetStartWithNavigation="0dp"
         app:navigationIcon="@drawable/ic_arrow_back"
-        app:navigationIconTint="#2563EB"
+        app:navigationIconTint="@color/primary_blue"
         app:title="Store Location"
-        app:titleTextColor="#172554"
+        app:titleTextColor="@color/primary_navy"
         app:titleTextAppearance="@style/TextAppearance.Widget.AppCompat.Toolbar.Title"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

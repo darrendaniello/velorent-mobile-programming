@@ -173,7 +173,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
                     android:layout_marginTop="16dp"
-                    android:backgroundTint="#2563EB"
+                    android:backgroundTint="@color/primary_blue"
                     android:text="Log In →"
                     android:textColor="#FFFFFF"
                     android:textSize="14sp"
@@ -199,7 +199,7 @@
                 android:layout_height="wrap_content"
                 android:text="Don't have an account? "
                 android:textSize="12sp"
-                android:textColor="#64748B"/>
+                android:textColor="@color/text_secondary"/>
 
             <TextView
                 android:id="@+id/tvRegisterHere"
@@ -207,7 +207,7 @@
                 android:layout_height="wrap_content"
                 android:text="Register here!"
                 android:textSize="12sp"
-                android:textColor="#2563EB"
+                android:textColor="@color/primary_blue"
                 android:textStyle="bold"
                 android:clickable="true"
                 android:focusable="true"/>
