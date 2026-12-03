@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    tools:context=".MyRentalsActivity">
+
+    <!-- AppBar -->
+    <include
+        android:id="@+id/appBar"
+        layout="@layout/item_app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Rental Content -->
+    <ScrollView
+        android:id="@+id/scrollRental"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:scrollbars="vertical"
+        app:layout_constraintTop_toBottomOf="@id/appBar"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavigationBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Page Title -->
+            <TextView
+                android:id="@+id/tvTitleRental"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Rentals"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#172554" />
+
+            <!-- Page Subtitle -->
+            <TextView
+                android:id="@+id/tvSubRental"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage your active reservations and scheduled rentals."
+                android:textSize="13sp"
+                android:textColor="#64748B"
+                android:layout_marginTop="4dp" />
+
+            <!-- Empty State -->
+            <TextView
+                android:id="@+id/tvEmptyRental"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No active rentals.\nTap the button below to browse available vehicles."
+                android:textAlignment="center"
+                android:gravity="center"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="#64748B"
+                android:visibility="gone"
+                android:layout_marginTop="64dp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Rental List -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvMyRentals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:nestedScrollingEnabled="false"
+                tools:listitem="@layout/item_my_rental" />
+
+            <!-- Back to Catalog Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBackToHome"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="20dp"
+                android:text="← Back to Vehicle Catalog"
+                android:textColor="#2563EB"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:backgroundTint="#EAF1FF"
+                app:cornerRadius="8dp"
+                app:elevation="0dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <include
+        android:id="@+id/bottomNavigationBar"
+        layout="@layout/item_bottom_navigation_bar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
