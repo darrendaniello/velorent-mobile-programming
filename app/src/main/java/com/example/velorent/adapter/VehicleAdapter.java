@@ -11,15 +11,16 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
 import com.example.velorent.R;
+import com.example.velorent.adapter.adapterModel.HomeVehicle;
 import com.example.velorent.adapter.adapterModel.Vehicle;
 import com.google.android.material.button.MaterialButton;
 
 import java.util.List;
 
 public class VehicleAdapter extends RecyclerView.Adapter<VehicleAdapter.vehicleViewHolder> {
-    private List<Vehicle> vehicleList;
+    private List<HomeVehicle> vehicleList;
 
-    public VehicleAdapter(List<Vehicle> vehicleList) {
+    public VehicleAdapter(List<HomeVehicle> vehicleList) {
         this.vehicleList = vehicleList;
     }
 
@@ -32,7 +33,7 @@ public class VehicleAdapter extends RecyclerView.Adapter<VehicleAdapter.vehicleV
 
     @Override
     public void onBindViewHolder(@NonNull VehicleAdapter.vehicleViewHolder holder, int position) {
-        Vehicle vehicle = vehicleList.get(position);
+        HomeVehicle vehicle = vehicleList.get(position);
 
         Glide.with(holder.itemView.getContext())
                 .load(vehicle.getImage())
