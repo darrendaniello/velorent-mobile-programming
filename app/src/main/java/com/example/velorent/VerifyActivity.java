@@ -14,9 +14,9 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class VerifyActivity extends AppCompatActivity implements View.OnClickListener {
 
-    Button btnBack, btnVerify;
+    Button btnVerify;
     EditText et0tp1, et0tp2, et0tp3, et0tp4;
-    TextView tvResend;
+    TextView tvResend, btnBack;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -37,11 +37,7 @@ public class VerifyActivity extends AppCompatActivity implements View.OnClickLis
         setUpAutoMove(et0tp3, et0tp4);
 
         btnBack.setOnClickListener(this);
-
-        tvResend.setOnClickListener(v ->
-            Toast.makeText(this, "Kode OTP baru telah dikirim!", Toast.LENGTH_SHORT).show()
-        );
-
+        tvResend.setOnClickListener(this);
         btnVerify.setOnClickListener(this);
    }
 
@@ -67,6 +63,8 @@ public class VerifyActivity extends AppCompatActivity implements View.OnClickLis
         int id = v.getId();
         if(id == R.id.btnBackVerify){
             finish();
+        } else if(id == R.id.tvResend){
+            Toast.makeText(this, "Kode OTP baru telah dikirim!", Toast.LENGTH_SHORT).show();
         } else if(id == R.id.btnVerifyContinue) {
             String code = String.format("%s%s%s%s",
                     et0tp1.getText().toString(),
