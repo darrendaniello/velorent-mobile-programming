@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Velorent">
         <activity
-            android:name=".HomeActivity"
+            android:name=".MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -21,6 +21,19 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".VerifyActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Velorent"
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".ProfileActivity"
             android:exported="false"
@@ -35,6 +48,10 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".LocationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".HomeActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
     </application>
