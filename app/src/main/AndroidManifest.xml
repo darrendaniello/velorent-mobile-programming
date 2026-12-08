@@ -26,11 +26,11 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".MyRentalsActivity"
+            android:name=".MyReceiptActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".RentalHistoryActivity"
+            android:name=".ReceiptHistoryActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
