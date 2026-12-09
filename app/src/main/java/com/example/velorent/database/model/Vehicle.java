@@ -7,7 +7,7 @@ public class Vehicle {
     private String brand;
     private int pricePerDay;
     private String transmission;
-    private String image;
+    private int image;
     private String description;
 
     public Long getVehicleId() {
@@ -58,11 +58,11 @@ public class Vehicle {
         this.transmission = transmission;
     }
 
-    public String getImage() {
+    public int getImage() {
         return image;
     }
 
-    public void setImage(String image) {
+    public void setImage(int image) {
         this.image = image;
     }
 
