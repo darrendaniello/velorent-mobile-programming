@@ -1,5 +1,6 @@
 package com.example.velorent.adapter;
 
+import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -11,16 +12,16 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
 import com.example.velorent.R;
-import com.example.velorent.adapter.adapterModel.HomeVehicle;
-import com.example.velorent.adapter.adapterModel.Vehicle;
+import com.example.velorent.database.model.Vehicle;
 import com.google.android.material.button.MaterialButton;
 
 import java.util.List;
+import java.util.Locale;
 
 public class VehicleAdapter extends RecyclerView.Adapter<VehicleAdapter.vehicleViewHolder> {
-    private List<HomeVehicle> vehicleList;
+    private List<Vehicle> vehicleList;
 
-    public VehicleAdapter(List<HomeVehicle> vehicleList) {
+    public VehicleAdapter(List<Vehicle> vehicleList) {
         this.vehicleList = vehicleList;
     }
 
@@ -33,19 +34,24 @@ public class VehicleAdapter extends RecyclerView.Adapter<VehicleAdapter.vehicleV
 
     @Override
     public void onBindViewHolder(@NonNull VehicleAdapter.vehicleViewHolder holder, int position) {
-        HomeVehicle vehicle = vehicleList.get(position);
+        Vehicle vehicle = vehicleList.get(position);
+        Context context = holder.itemView.getContext();
 
-        Glide.with(holder.itemView.getContext())
-                .load(vehicle.getImage())
+        int resId = context.getResources().getIdentifier(
+                vehicle.getImage(), "drawable", context.getPackageName()
+        );
+
+        Glide.with(context)
+                .load(resId != 0 ? resId : R.drawable.ic_launcher_foreground)
                 .centerInside()
                 .into(holder.ivVehicle);
 
-        holder.tvVehicleName.setText(vehicle.getVehicleName());
-        holder.tvVehicleType.setText(vehicle.getVehicleType());
+        holder.tvVehicleName.setText(vehicle.getModelName());
+        holder.tvVehicleType.setText(vehicle.getType());
         holder.tvVehiclePrice.setText(
                 String.format(
-                        new java.util.Locale("id", "ID"),
-                        "Rp %,.0f / day",
+                        Locale.forLanguageTag("id-ID"),
+                        "Rp %,d / day",
                         vehicle.getPricePerDay()
                 )
         );
