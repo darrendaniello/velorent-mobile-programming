@@ -17,14 +17,16 @@ import com.example.velorent.database.model.Vehicle;
 
 import java.util.List;
 
-public class HomeActivity extends AppCompatActivity {
+public class HomeActivity extends BaseActivity {
+
+    @Override protected int getLayoutId() { return R.layout.activity_home; }
+    @Override protected int getActiveTab() { return TAB_BROWSE; }
     private RecyclerView rvVehicles;
     private VehicleAdapter adapter;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_home);
 
         rvVehicles = findViewById(R.id.rvVehicles);
         List<Vehicle> vehicles = JsonHelper.loadVehicles(this);
