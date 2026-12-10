@@ -1,0 +1,12 @@
+[
+  { "vehicleId": 1,  "modelName": "Avanza",       "type": "Car",        "brand": "Toyota",     "pricePerDay": 250000, "transmission": "Manual",    "image": "img_car_avanza",       "description": "Family MPV with spacious interior." },
+  { "vehicleId": 2,  "modelName": "Brio",         "type": "Car",        "brand": "Honda",      "pricePerDay": 200000, "transmission": "Automatic", "image": "img_car_brio",         "description": "Compact city car with fuel efficiency." },
+  { "vehicleId": 3,  "modelName": "Xpander",      "type": "Car",        "brand": "Mitsubishi", "pricePerDay": 350000, "transmission": "Automatic", "image": "img_car_xpander",      "description": "Comfortable MPV for family trips." },
+  { "vehicleId": 4,  "modelName": "Innova Zenix", "type": "Car",        "brand": "Toyota",     "pricePerDay": 450000, "transmission": "Automatic", "image": "img_car_inova",        "description": "Premium MPV with spacious cabin." },
+  { "vehicleId": 5,  "modelName": "Fortuner",     "type": "Car",        "brand": "Toyota",     "pricePerDay": 650000, "transmission": "Automatic", "image": "img_car_fortuner",     "description": "Premium SUV for long-distance travel." },
+  { "vehicleId": 6,  "modelName": "Vario 160",    "type": "Motorcycle", "brand": "Honda",      "pricePerDay": 100000, "transmission": "Automatic", "image": "img_motorcycle_vario", "description": "Stylish scooter for daily transportation." },
+  { "vehicleId": 7,  "modelName": "NMAX",         "type": "Motorcycle", "brand": "Yamaha",     "pricePerDay": 120000, "transmission": "Automatic", "image": "img_motorcycle_nmax",  "description": "Comfortable maxi scooter." },
+  { "vehicleId": 8,  "modelName": "PCX 160",      "type": "Motorcycle", "brand": "Honda",      "pricePerDay": 125000, "transmission": "Automatic", "image": "img_motorcycle_pcx",   "description": "Premium scooter with modern design." },
+  { "vehicleId": 9,  "modelName": "Ertiga",       "type": "Car",        "brand": "Suzuki",     "pricePerDay": 275000, "transmission": "Manual",    "image": "img_car_ertiga",       "description": "Practical MPV for family use." },
+  { "vehicleId": 10, "modelName": "Pajero Sport", "type": "Car",        "brand": "Mitsubishi", "pricePerDay": 700000, "transmission": "Automatic", "image": "img_car_pajero",       "description": "Powerful SUV with premium comfort." }
+]
