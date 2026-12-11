@@ -19,7 +19,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     // rental
     public static final String RENTAL_ID = "RentalID";
-    public static final String RENTAL_USER_ID = "UserID";
     public static final String RENTAL_VEHICLE_ID = "VehicleID";
     public static final String RENTAL_DURATION = "Duration";
     public static final String RENTAL_START_DATE = "StartDate";
@@ -34,20 +33,12 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     public static final String VEHICLE_IMAGE = "Image Link";
     public static final String VEHICLE_DESC = "Description";
 
-    // User
-    public static final String USER_ID = "UserID";
-    public static final String USER_NAME = "Username";
-    public static final String USER_PASSWORD = "Password";
-    public static final String USER_PHONE = "Number";
-
-    private static final String CREATE_TABLE_RENTAL = "CREATE TABLE IF NOT EXISTS " + TABLE_RENTAL + " (" +
+        private static final String CREATE_TABLE_RENTAL = "CREATE TABLE IF NOT EXISTS " + TABLE_RENTAL + " (" +
             RENTAL_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
-            RENTAL_USER_ID + " INTEGER NOT NULL, " +
             RENTAL_VEHICLE_ID + " INTEGER NOT NULL, " +
             RENTAL_DURATION + " INTEGER NOT NULL, " +
             RENTAL_START_DATE + " TEXT NOT NULL, " +
             RENTAL_STATUS + " TEXT NOT NULL, " +
-            "FOREIGN KEY " + RENTAL_USER_ID + " REFERENCES " + TABLE_USER + "(" + USER_ID + ")," +
             "FOREIGN KEY " + RENTAL_VEHICLE_ID + " REFERENCES " + TABLE_VEHICLE + "(" + VEHICLE_ID + ")," +
             ")";
 
@@ -61,14 +52,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
             VEHICLE_DESC + "TEXT NOT NULL" +
             ")";
 
-    private static final String CREATE_TABLE_USER = "CREATE TABLE IF NOT EXISTS " +TABLE_USER + " (" +
-            USER_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
-            USER_NAME + " TEXT NOT NULL, " +
-            USER_PASSWORD + " TEXT NOT NULL, " +
-            USER_PHONE + " TEXT NOT NULL" +
-            ")";
-
-
     public DatabaseHelper(Context context){
         super(context, DATABASE_NAME, null, DATABASE_VERSION);
     }
@@ -79,7 +62,6 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
         db.execSQL(CREATE_TABLE_RENTAL);
         db.execSQL(CREATE_TABLE_VEHICLE);
-        db.execSQL(CREATE_TABLE_USER);
     }
 
     @Override
