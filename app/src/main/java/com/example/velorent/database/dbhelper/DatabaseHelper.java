@@ -27,7 +27,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     // Vehicle
     public static final String VEHICLE_ID = "VehicleID";
     public static final String VEHICLE_BRAND = "Brand";
-    public static final String VEHICLE_MODEL = "Model";
+    public static final String VEHICLE_MODEL = "ModelName";
+    public static final String VEHICLE_TYPE = "Type";
     public static final String VEHICLE_PRICE_PER_DAY = "Price/Day";
     public static final String VEHICLE_TRANSMISSION = "Transmission";
     public static final String VEHICLE_IMAGE = "Image Link";
@@ -46,6 +47,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
             VEHICLE_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
             VEHICLE_BRAND + " TEXT NOT NULL, " +
             VEHICLE_MODEL + " TEXT NOT NULL, " +
+            VEHICLE_TYPE + " TEXT NOT NULL, " +
             VEHICLE_PRICE_PER_DAY + " INTEGER NOT NULL, " +
             VEHICLE_TRANSMISSION + " TEXT NOT NULL, " +
             VEHICLE_IMAGE + " TEXT NOT NULL, " +
