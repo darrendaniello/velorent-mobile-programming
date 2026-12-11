@@ -3,7 +3,6 @@ package com.example.velorent.database.dbhelper;
 import android.content.Context;
 
 import com.example.velorent.database.model.Rental;
-import com.example.velorent.database.model.User;
 import com.example.velorent.database.model.Vehicle;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
@@ -21,11 +20,6 @@ public class JsonHelper {
     public static List<Rental> loadRentals(Context context) {
         Type type = new TypeToken<List<Rental>>() {}.getType();
         return loadList(context, "rentals.json", type);
-    }
-
-    public static List<User> loadUsers(Context context) {
-        Type type = new TypeToken<List<User>>() {}.getType();
-        return loadList(context, "users.json", type);
     }
 
     public static List<Vehicle> loadVehicles(Context context) {
