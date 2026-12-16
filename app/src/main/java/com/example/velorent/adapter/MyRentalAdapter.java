@@ -1,5 +1,6 @@
 package com.example.velorent.adapter;
 
+import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -14,9 +15,14 @@ import com.example.velorent.R;
 import com.example.velorent.adapter.adapterModel.MyRental;
 import com.google.android.material.button.MaterialButton;
 
+import java.time.format.DateTimeFormatter;
 import java.util.List;
+import java.util.Locale;
 
 public class MyRentalAdapter extends RecyclerView.Adapter<MyRentalAdapter.MyRentalViewHolder> {
+    private static final DateTimeFormatter DATE_FORMAT =
+            DateTimeFormatter.ofPattern("d MMM yyyy", Locale.ENGLISH);
+
     private List<MyRental> myRentals;
 
     public MyRentalAdapter(List<MyRental> myRentals) {
@@ -33,26 +39,31 @@ public class MyRentalAdapter extends RecyclerView.Adapter<MyRentalAdapter.MyRent
     @Override
     public void onBindViewHolder(@NonNull MyRentalAdapter.MyRentalViewHolder holder, int position) {
         MyRental rental = myRentals.get(position);
-
-        Glide.with(holder.itemView.getContext())
-                .load(rental.getImage())
+        
+        Context context = holder.itemView.getContext();
+        int resId = context.getResources().getIdentifier(
+                rental.getImage(), "drawable", context.getPackageName()
+        );
+        Glide.with(context)
+                .load(resId != 0 ? resId : R.drawable.ic_launcher_foreground)
                 .centerInside()
                 .into(holder.ivVehicle);
 
         holder.tvRentalStatus.setText(rental.getRentalStatus());
         holder.tvVehicleName.setText(rental.getVehicleName());
 
-        holder.tvStartDate.setText(rental.getStartDate().toString());
-        holder.tvEndDate.setText(rental.getEndDate().toString());
+        holder.tvStartDate.setText(rental.getStartDate().format(DATE_FORMAT));
+        holder.tvEndDate.setText(rental.getEndDate().format(DATE_FORMAT));
 
-        holder.tvDuration.setText(rental.getDuration() + " days");
+        int days = rental.getDuration();
+        holder.tvDuration.setText(days + (days == 1 ? " day" : " days"));
 
         holder.btnUpdateDuration.setOnClickListener(v -> {
-            // TODO: Update rental duration
+           // context.startActivity(MyRentalActivity.createIntent(context, updateDuration = true, rental)); ini nguwawor cik, aku asal aja hehe -farrel
         });
 
         holder.btnCancelRental.setOnClickListener(v -> {
-            // TODO: Cancel rental
+           // context.startActivity(MyRentalActivity.createIntent(context, cancelRental = true, rental)); ini nguwawor cik, aku asal aja hehe -farrel
         });
     }
 

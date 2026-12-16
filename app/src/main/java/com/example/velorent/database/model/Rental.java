@@ -1,6 +1,10 @@
 package com.example.velorent.database.model;
 
 public class Rental {
+    public static final String STATUS_ACTIVE = "ACTIVE";
+    public static final String STATUS_COMPLETED = "COMPLETED";
+    public static final String STATUS_CANCELLED = "CANCELLED";
+    
     private Long rentalId;
     private Long vehicleId;
     private int duration;

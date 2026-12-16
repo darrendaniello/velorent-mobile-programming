@@ -38,7 +38,27 @@ public class RentalDAO {
         return db.insert(DatabaseHelper.TABLE_RENTAL, null, values);
     }
 
+    public long newRental(long vehicleId, int duration, String startDate, String status) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+
+        values.put(DatabaseHelper.RENTAL_VEHICLE_ID, vehicleId);
+        values.put(DatabaseHelper.RENTAL_DURATION, duration);
+        values.put(DatabaseHelper.RENTAL_START_DATE, startDate);
+        values.put(DatabaseHelper.RENTAL_STATUS, status);
+
+        return db.insert(DatabaseHelper.TABLE_RENTAL, null, values);
+    }
+
     public List<Rental> getAllRental(){
+        return queryRentals(null, null);
+    }
+
+    public List<Rental> getRentalsByStatus(String status) {
+        return queryRentals(DatabaseHelper.RENTAL_STATUS + " = ?", new String[]{status});
+    }
+
+    private List<Rental> queryRentals(String selection, String[] selectionArgs) {
         List<Rental> rentalList = new ArrayList<>();
         SQLiteDatabase db = dbHelper.getReadableDatabase();
 
@@ -47,8 +67,8 @@ public class RentalDAO {
         try (Cursor cursor = db.query(
                 DatabaseHelper.TABLE_RENTAL,
                 null,
-                null,
-                null,
+                selection,
+                selectionArgs,
                 null,
                 null,
                 orderBy
@@ -59,7 +79,7 @@ public class RentalDAO {
                 } while(cursor.moveToNext());
             }
         }
-        return null;
+        return rentalList;
     }
 
     private Rental mapCursorToRental(Cursor cursor) {

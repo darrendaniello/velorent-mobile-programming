@@ -46,19 +46,19 @@ public class VehicleDAO {
 
     public Vehicle getVehicleById(Long vehicleId) {
         SQLiteDatabase db = dbHelper.getReadableDatabase();
-        String query = "SELECT * FROM " + DatabaseHelper.TABLE_VEHICLE + " WHERE " + DatabaseHelper.VEHICLE_ID + " = ?";
+        String selection = DatabaseHelper.VEHICLE_ID + " = ?";
         String[] selectionArgs = {String.valueOf(vehicleId)};
 
         try (Cursor cursor = db.query(
                 DatabaseHelper.TABLE_VEHICLE,
                 null,
-                query,
+                selection,
                 selectionArgs,
                 null,
                 null,
                 null
         )) {
-            if (cursor.moveToNext()) {
+            if (cursor.moveToFirst()) {
                 return mapCursorToVehicle(cursor);
             }
         }
@@ -86,7 +86,7 @@ public class VehicleDAO {
                 } while (cursor.moveToNext());
             }
         }
-        return null;
+        return vehicleList;
     }
 
     private Vehicle mapCursorToVehicle(Cursor cursor) {
