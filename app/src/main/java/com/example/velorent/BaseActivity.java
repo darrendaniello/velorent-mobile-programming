@@ -35,13 +35,23 @@ public abstract class BaseActivity extends AppCompatActivity {
     }
 
     private void setupBottomNav() {
-        findViewById(R.id.llBrowse).setOnClickListener(v -> navigateTo(TAB_BROWSE, HomeActivity.class));
-        findViewById(R.id.llMyRental).setOnClickListener(v -> navigateTo(TAB_MY_RENTAL, MyCartActivity.class));
-        findViewById(R.id.llProfile).setOnClickListener(v -> navigateTo(TAB_PROFILE, ProfileActivity.class));
+        findViewById(R.id.llBrowse).setOnClickListener(v ->
+                navigateTo(HomeActivity.class));
 
-        highlight(R.id.ivBrowse, R.id.tvBrowse, getActiveTab() == TAB_BROWSE);
-        highlight(R.id.ivMyRental, R.id.tvMyRental, getActiveTab() == TAB_MY_RENTAL);
-        highlight(R.id.ivProfile, R.id.tvProfile, getActiveTab() == TAB_PROFILE);
+        findViewById(R.id.llMyRental).setOnClickListener(v ->
+                navigateTo(MyRentalActivity.class));
+
+        findViewById(R.id.llProfile).setOnClickListener(v ->
+                navigateTo(ProfileActivity.class));
+
+        highlight(R.id.ivBrowse, R.id.tvBrowse,
+                getActiveTab() == TAB_BROWSE);
+
+        highlight(R.id.ivMyRental, R.id.tvMyRental,
+                getActiveTab() == TAB_MY_RENTAL);
+
+        highlight(R.id.ivProfile, R.id.tvProfile,
+                getActiveTab() == TAB_PROFILE);
     }
 
     private void highlight(int imageId, int textId, boolean active) {
