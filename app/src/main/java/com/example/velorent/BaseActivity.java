@@ -45,17 +45,27 @@ public abstract class BaseActivity extends AppCompatActivity {
     }
 
     private void highlight(int imageId, int textId, boolean active) {
+        ImageView icon = findViewById(imageId);
+        TextView label = findViewById(textId);
+        if (icon == null || label == null) return;
+
         int color = ContextCompat.getColor(this,
-                active ? R.color.primary_blue : R.color.black);   // ganti dengan warna utama app-mu
-        ((ImageView) findViewById(imageId)).setColorFilter(color);
-        ((TextView) findViewById(textId)).setTextColor(color);
+                active ? R.color.primary_blue : R.color.black);
+        icon.setColorFilter(color);
+        label.setTextColor(color);
     }
 
-    private void navigateTo(int tab, Class<?> target) {
-        if (tab == getActiveTab()) return;   // sudah di halaman ini
-        startActivity(new Intent(this, target)
-                .addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT));
+    @SuppressWarnings("deprecation")
+    protected void navigateTo(Class<?> target) {
+        if (target == getClass()) return;
+
+        Intent intent = new Intent(this, target)
+                .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        startActivity(intent);
         overridePendingTransition(0, 0);
-        finish();
+
+        if (!(this instanceof HomeActivity)) {
+            finish();
+        }
     }
 }

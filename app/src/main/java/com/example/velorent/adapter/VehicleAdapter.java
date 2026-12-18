@@ -11,6 +11,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
+import com.example.velorent.MyRentalActivity;
 import com.example.velorent.R;
 import com.example.velorent.database.model.Vehicle;
 import com.google.android.material.button.MaterialButton;
@@ -55,9 +56,8 @@ public class VehicleAdapter extends RecyclerView.Adapter<VehicleAdapter.vehicleV
                         vehicle.getPricePerDay()
                 )
         );
-        holder.btnRent.setOnClickListener(v -> {
-            // TODO Isi function button
-        });
+        holder.btnRent.setOnClickListener(v ->
+                context.startActivity(MyRentalActivity.createIntent(context, vehicle)));
     }
 
     @Override

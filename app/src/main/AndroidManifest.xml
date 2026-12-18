@@ -26,11 +26,11 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".MyCartActivity"
+            android:name=".MyRentalActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".ReceiptHistoryActivity"
+            android:name=".RentalHistoryActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
@@ -41,6 +41,10 @@
             android:name=".BaseActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value= "AIzaSyCQrswIE8R3n1aE8GsNK2YTDlrTUU4ZWU0" />
     </application>
 
 </manifest>
